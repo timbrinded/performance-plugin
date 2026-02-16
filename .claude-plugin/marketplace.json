@@ -1,0 +1,10 @@
+{
+  "plugins": [
+    {
+      "name": "performance-optimization",
+      "description": "Language-agnostic performance optimization skill distilled from Google's Abseil performance wisdom. Covers measurement methodology, optimization techniques, and cross-language patterns for C++, Rust, and TypeScript.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}

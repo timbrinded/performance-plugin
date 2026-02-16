@@ -10,17 +10,19 @@ This plugin repackages that wisdom into a progressive-disclosure skill format su
 
 ## Installation
 
-```bash
-claude plugin add github:timbrinded/performance-plugin
+Add the marketplace in Claude Code:
+
+```
+/plugin marketplace add timbrinded/performance-plugin
 ```
 
-To verify it installed:
+Then install the plugin:
 
-```bash
-claude plugin list
+```
+/plugin install performance-optimization@timbrinded-performance-plugin
 ```
 
-You should see `performance-optimization` in the output.
+Or use the interactive plugin manager (`/plugin`) and browse the **Discover** tab to find and install it.
 
 ## What it covers
 
