@@ -72,22 +72,26 @@ The skill triggers when you mention performance-related terms ("optimize", "make
 
 ## Structure
 
-```
+```text
 performance-skill/
   .claude-plugin/
-    plugin.json
-  skills/
-    performance/
-      SKILL.md
-      references/
-        philosophy.md
-        measurement.md
-        techniques-algorithms.md
-        techniques-memory.md
-        techniques-execution.md
-        techniques-allocations.md
-        optimization-process.md
-        language-equivalents.md
+    marketplace.json
+  plugins/
+    performance-optimization/
+      .claude-plugin/
+        plugin.json
+      skills/
+        performance/
+          SKILL.md
+          references/
+            philosophy.md
+            measurement.md
+            techniques-algorithms.md
+            techniques-memory.md
+            techniques-execution.md
+            techniques-allocations.md
+            optimization-process.md
+            language-equivalents.md
 ```
 
 ## License
