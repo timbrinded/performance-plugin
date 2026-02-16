@@ -11,7 +11,7 @@ This plugin repackages that wisdom into a progressive-disclosure skill format su
 ## Installation
 
 ```bash
-claude plugin add github:timbrinded/performance-skill
+claude plugin add github:timbrinded/performance-plugin
 ```
 
 To verify it installed:
